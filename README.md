@@ -42,7 +42,7 @@ Starting from SMILES strings of 3,336 unique molecules, physicochemical properti
 
 ### Step 3: Machine Learning Analysis & SHAP Interpretation
 
-**File:** `Analysisallschemes.ipynb`
+**File:** `shapwithPCA.ipynb`
 
 This notebook integrates the computed topological indices with the molecular property data and executes the complete modeling pipeline. Key aspects include:
 
