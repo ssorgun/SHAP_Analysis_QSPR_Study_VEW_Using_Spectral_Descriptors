@@ -66,6 +66,26 @@ The analysis is primarily presented for the **`alpha_v`** scheme, with results i
 - **XLogP** predictions yield the highest SHAP values, driven primarily by resolvent and HL‑based features.
 - **PSA** is dominated by moment-based descriptors, especially the third moment of the weighted Laplacian (\(S_3^{\mathcal{L}_w}\)).
 
----
-
 ## Repository Structure
+
+All charts and tables for the three tests, organized according to the **alpha_v** scheme, are listed below as compressed 7-Zip archives.
+
+### 📦 How to Access the Data
+Due to file size limitations, some archives are split into multiple parts. To extract them:
+1. Download all parts of the relevant folder (e.g., `.001`, `.002`).
+2. Ensure all parts are in the same directory.
+3. Right-click only the **first part** (`.001`) and select `7-Zip` > `Extract Here`.
+
+
+| Folder / Archive Name | Description |
+| :--- | :--- |
+| `results_Scheme_alpha_v_Run_1.7z.001` | Charts and tables for Test 1 (Part 1) |
+| `results_Scheme_alpha_v_Run_1.7z.002` | Charts and tables for Test 1 (Part 2) |
+| `results_Scheme_alpha_v_Run_2.7z.001` | Charts and tables for Test 1 (Part 1) |
+| `results_Scheme_alpha_v_Run_2.7z.002` | Charts and tables for Test 1 (Part 2) |
+| `results_Scheme_alpha_v_Run_3.7z.001` | Charts and tables for Test 1 (Part 1) |
+| `results_Scheme_alpha_v_Run_3.7z.002` | Charts and tables for Test 1 (Part 2) |
+| `GLOBAL_SCHEME_COMPARISON.7z`         | Charts and tables for all schemes     |
+
+
+
