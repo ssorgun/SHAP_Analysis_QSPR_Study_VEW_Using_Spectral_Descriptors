@@ -87,7 +87,7 @@ Due to file size limitations, some archives are split into multiple parts. To ex
 | `results_Scheme_alpha_v_Run_2.7z.003` | Charts and tables for Test 2 (Part 3) |
 | `results_Scheme_alpha_v_Run_3.7z.001` | Charts and tables for Test 3 (Part 1) |
 | `results_Scheme_alpha_v_Run_3.7z.002` | Charts and tables for Test 3 (Part 2) |
-| `results_Scheme_alpha_v_Run_1.7z.003` | Charts and tables for Test 3 (Part 3) |
+| `results_Scheme_alpha_v_Run_3.7z.003` | Charts and tables for Test 3 (Part 3) |
 | `GLOBAL_SCHEME_COMPARISON.7z`         | Charts and tables for all schemes     |
 
 
